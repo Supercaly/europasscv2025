@@ -34,3 +34,13 @@
 \def\ecv@label@spokeninteraction{Interação oral}
 \def\ecv@label@cefrlevels{Níveis: A1 e A2: Utilizador elementar - B1 e B2: Utilizador independente - C1 e C2: Utilizador proficiente}
 \def\ecv@label@drivinglicence{Carta de condução}
+\def\ecv@label@sec@education{Educação e Formação}
+\def\ecv@label@sec@work{Experiência Profissional}
+\def\ecv@label@sec@languages{Competências Linguísticas}
+\def\ecv@label@sec@skills{Competências}
+\def\ecv@label@sec@conferences{Conferências e Seminários}
+\def\ecv@label@sec@projects{Projetos}
+\def\ecv@label@sec@awards{Distinções e Prémios}
+\def\ecv@label@sec@drivinglicence{Carta de Condução}
+\def\ecv@label@sec@publications{Publicações}
+\def\ecv@label@sec@certifications{Certificações}
