@@ -38,7 +38,7 @@ At the moment, the `europasscv2025` class implements only the *"classic"* Europa
 - Section headings with full-width decorative rule
 - Optional bibliography support via `europasscv2025-bibliography.sty` (powered by `biblatex` and `biber`)
 - Supports pdfLaTeX, XeLaTeX, and LuaLaTeX
-- Support for `English` and `Italian` labels, easily extensible to other languages
+- Support for `English` ,`German`,`hungarian`, `Italian` and `romanian`, labels, easily extensible to other languages
 
 ## Download and installation
 
