@@ -1,0 +1,36 @@
+% ecv_portuguese.def
+% Copyright 2026 Ivo Rosa
+%
+% This work may be distributed and/or modified under the conditions of
+% the LaTeX Project Public License, either version 1.3 of this license
+% or (at your option) any later version.
+% The latest version of this license is in
+%   https://www.latex-project.org/lppl.txt
+% and version 1.3c or later is part of all distributions of LaTeX
+% version 2008 or later.
+%
+% This work has the LPPL maintenance status `maintained'.
+%
+% The Current Maintainer of this work is Ivo Rosa.
+%
+\ProvidesFile{ecv_portuguese.def}[2026-05-20 europasscv2025 Portuguese language definition]
+%
+\def\ecv@label@dob{Data de nascimento}
+\def\ecv@label@gender{Género}
+\def\ecv@label@nationality{Nacionalidade}
+\def\ecv@label@phone{Telefone}
+\def\ecv@label@email{Endereço de correio eletrónico}
+\def\ecv@label@website{Sítio Web}
+\def\ecv@label@address{Morada}
+\def\ecv@label@home{Casa}
+\def\ecv@label@mobile{Telemóvel}
+\def\ecv@label@mothertongue{Língua(s) materna(s)}
+\def\ecv@label@understanding{Compreensão}
+\def\ecv@label@speaking{Falar}
+\def\ecv@label@writing{Escrever}
+\def\ecv@label@listening{Compreensão oral}
+\def\ecv@label@reading{Leitura}
+\def\ecv@label@spokenproduction{Produção oral}
+\def\ecv@label@spokeninteraction{Interação oral}
+\def\ecv@label@cefrlevels{Níveis: A1 e A2: Utilizador elementar - B1 e B2: Utilizador independente - C1 e C2: Utilizador proficiente}
+\def\ecv@label@drivinglicence{Carta de condução}

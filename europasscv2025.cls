@@ -51,6 +51,7 @@
 \DeclareOption{hungarian}{\renewcommand{\ecv@lang}{hungarian}}
 \DeclareOption{italian}{\renewcommand{\ecv@lang}{italian}}
 \DeclareOption{romanian}{\renewcommand{\ecv@lang}{romanian}}
+\DeclareOption{portuguese}{\renewcommand{\ecv@lang}{portuguese}}
 
 % Color schemes
 \newcommand{\ecv@colorscheme}{default}% Default color scheme
